@@ -1,0 +1,21 @@
+LIBRARY MANAGEMENT SYSTEM
+
+A library management system is used to manage library activities.
+
+Library Services:
+- Book searching
+- Book issuing
+- Book returning
+- Member registration
+- Book reservation
+- Fine management
+
+Library Working Hours:
+Monday to Saturday: 9 AM to 5 PM
+Sunday: Holiday
+
+Library Rules:
+- Every member must have a valid library ID.
+- Maintain silence inside the library.
+- Return books on time.
+- Do not damage library books.

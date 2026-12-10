@@ -1,0 +1,18 @@
+BOOK ISSUE AND RETURN
+
+Book Issue:
+- Member must provide a valid Library ID.
+- Book availability is checked.
+- Available books can be issued.
+- Issue date and due date are recorded.
+
+Book Return:
+- Member submits the borrowed book.
+- Librarian verifies the book.
+- Return date is recorded.
+
+Rules:
+- Students can borrow 3 books.
+- Teachers can borrow 5 books.
+- Borrowing period is 14 days.
+- Reference books cannot be borrowed outside the library.

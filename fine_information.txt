@@ -1,0 +1,17 @@
+FINE INFORMATION
+
+The library charges a fine for late book returns.
+
+Fine Amount:
+Rs. 5 per day for each overdue book.
+
+Example:
+If a book is returned 4 days late:
+
+Fine = 4 x 5
+Total Fine = Rs. 20
+
+Rules:
+- No fine for on-time returns.
+- Fine is charged for each overdue day.
+- Lost or damaged books may require replacement charges.

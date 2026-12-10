@@ -1,0 +1,19 @@
+MEMBERSHIP INFORMATION
+
+Students and teachers can register as library members.
+
+Student Membership:
+- Maximum 3 books.
+- Valid for one academic year.
+
+Teacher Membership:
+- Maximum 5 books.
+
+Registration Requirements:
+- Full Name
+- Student ID
+- Department
+- Email Address
+- Contact Number
+
+Every member receives a unique Library ID.

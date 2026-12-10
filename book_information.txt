@@ -1,0 +1,28 @@
+
+BOOK INFORMATION
+
+Book 1:
+Book Name: Python Programming
+Author: Eric Matthes
+Category: Computer Science
+Availability: Available
+Copies: 5
+
+Description:
+Python Crash Course is a beginner-friendly
+book that teaches Python programming.
+It covers variables, data types, loops,
+functions, classes, file handling and
+working with real-world projects.
+Book 2:
+
+Book Name: Artificial Intelligence
+Author: Stuart Russell
+Category: Artificial Intelligence
+Availability: Available
+Copies: 3
+
+Description:
+This book introduces artificial intelligence
+concepts, intelligent agents, problem solving,
+machine learning and knowledge representation.
